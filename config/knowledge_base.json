@@ -1,0 +1,24 @@
+{
+  "brand": "OS Shelter",
+  "product": "OS Shelter Garbage Bags",
+  "usp": ["leak proof", "strong", "heavy duty", "reliable for everyday waste handling"],
+  "core_focus": "small and individual buyers",
+  "valid_buyers": ["individual", "household", "restaurant", "office", "hotel", "society", "facility management", "hospital", "factory", "institution", "distributor", "bulk buyer"],
+  "qualification_rules": {
+    "max_leads_per_day": 5,
+    "minimum_score": 80,
+    "quantity_is_not_required": true,
+    "require_evidence": true,
+    "reject_generic_content": true
+  },
+  "search_themes": [
+    "direct buying intent",
+    "product requirement",
+    "garbage bag problems",
+    "leaking or tearing bags",
+    "local purchase intent",
+    "business waste requirements",
+    "supplier requests",
+    "recommendation requests"
+  ]
+}
